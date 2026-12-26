@@ -17,6 +17,8 @@ export interface Naat {
   cutSegments?: string; // JSON string of cut segments [{start, end}] for AI training data
   cutStatus?: string; // "processing" | "done" | "failed" | null
   cutModelVersion?: string; // model revision that produced cutSegments; null/absent = older model
+  exclude?: boolean;
+  best?: boolean;
   pendingSourceAudioId?: string;
   pendingCutSegments?: string;
   pendingCutAudio?: string;
@@ -112,7 +114,11 @@ export interface IAppwriteService {
     pureOnly?: boolean,
   ): Promise<Naat[]>;
   getNaatById(id: string): Promise<Naat>;
-  searchNaats(query: string, channelId?: string | null, pureOnly?: boolean): Promise<Naat[]>;
+  searchNaats(
+    query: string,
+    channelId?: string | null,
+    pureOnly?: boolean,
+  ): Promise<Naat[]>;
   getAudioUrl(audioId?: string | null): Promise<AudioUrlResponse>;
   getChannels(): Promise<Channel[]>;
   incrementAppView(naatId: string): Promise<void>;

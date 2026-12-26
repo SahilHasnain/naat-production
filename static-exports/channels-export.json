@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "exportedAt": "2026-11-01T08:41:10.668Z",
+    "exportedAt": "2026-10-17T06:32:39.693Z",
     "totalItems": 1,
     "version": "1.0",
     "source": "Appwrite Database",
@@ -16,9 +16,6 @@
       "naatCount": 0,
       "lastUpdated": null,
       "isOther": false,
-      "minLatest": null,
-      "minPopular": null,
-      "maxDuration": null,
       "$id": "69ce12240038c9fa4254",
       "$sequence": 3,
       "$createdAt": "2026-04-02T06:52:22.279+00:00",
